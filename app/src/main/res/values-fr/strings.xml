@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2021 Chaldeaprjkt
+                   2022 crDroid Android Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <string name="settings_title">Espace de jeu</string>
+    <string name="settings_summary">Gérez votre configuration de jeu</string>
+    <string name="app_selector_label">Choisis ton jeu</string>
+    <string name="auto_brightness_disabled_title">Désactiver la luminosité automatique</string>
+    <string name="auto_brightness_disabled_summary">Garder la luminosité réglée en jeu</string>
+    <string name="heads_up_disabled_title">Désactiver les notifications flottantes</string>
+</resources>

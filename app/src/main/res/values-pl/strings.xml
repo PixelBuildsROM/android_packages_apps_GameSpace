@@ -27,6 +27,7 @@
     <string name="game_list_title">Biblioteka</string>
     <string name="game_remove_message">Czy na pewno chcesz usunąć %1$s z biblioteki?</string>
     <string name="app_search_title">Wyszukaj</string>
+    <string name="three_screenshot_disabled_summary">Tymczasowe wyłączenie gestu zrzutu ekranu trzema palcami podczas gry</string>
     <string name="three_screenshot_disabled_title">Wyłączenie funkcji przeciągnięcia palcem w celu wykonania zrzutu ekranu</string>
     <string name="state_enabled">włączone</string>
     <string name="state_disabled">wyłączone</string>

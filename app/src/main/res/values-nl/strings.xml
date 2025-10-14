@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2021 Chaldeaprjkt
+                   2022 crDroid Android Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <string name="game_mode_unsupported">Niet-ondersteund</string>
+    <string name="game_mode_standard">Standaard</string>
+    <string name="game_mode_performance">Prestatie</string>
+    <string name="game_mode_battery">Batterij</string>
+    <string name="heads_up_title">Heads up</string>
+    <string name="fps_Info_title">FPS informatie</string>
+    <string name="stay_awake_title">Blijf wakker</string>
+    <string name="stay_awake_summary">Houd scherm aan tijdens het spel</string>
+    <string name="ringer_mode_title">Beltoon modus</string>
+    <string name="ringer_mode_silent">Stil</string>
+    <string name="ringer_mode_vibrate">Trillen</string>
+    <string name="ringer_mode_normal">Normaal</string>
+    <string name="suppress_fullscreen_intent_title">Blokkeer volledig scherm</string>
+    <string name="suppress_fullscreen_intent_summary">Voorkom dat volledig scherm afspraken zoals inkomende oproepen worden weergegeven tijdens in-game</string>
+    <string name="per_app_title">Spel configureren</string>
+    <string name="per_app_mode_title">Voorkeursmodus</string>
+    <string name="per_app_angle_title">Gebruik ANGLE (experimenteel)</string>
+    <string name="per_app_angle_summary">Gebruik ANGLE renderer in plaats van oorspronkelijke GLES drivers.\nWAARSCHUWING!! Kan game graphics onderbreken, gebruik met voorzichtigheid!</string>
+    <string name="cant_find_angle_pkg">ANGLE is niet beschikbaar op uw systeem</string>
+    <string name="per_app_unregister">%1$s uit bibliotheek verwijderen</string>
+</resources>
